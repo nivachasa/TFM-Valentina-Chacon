@@ -1,0 +1,17 @@
+modelo,escenario,variante,predictores,umbral,% señalados,recall,precisión,F1
+Random Forest,E1,con macro,21,0.5372,22.8,0.426,0.599,0.498
+HistGradientBoosting,E1,con macro,21,0.5518,23.4,0.433,0.594,0.501
+Random Forest,E1+,con macro,24,0.5193,23.4,0.521,0.715,0.603
+HistGradientBoosting,E1+,con macro,24,0.5532,23.3,0.532,0.733,0.616
+Random Forest,E2,con macro,30,0.6302,23.7,0.655,0.886,0.753
+HistGradientBoosting,E2,con macro,30,0.7065,24.4,0.676,0.889,0.768
+Random Forest,E3,con macro,36,0.6688,22.9,0.665,0.931,0.776
+HistGradientBoosting,E3,con macro,36,0.7681,23.7,0.676,0.914,0.777
+Random Forest,E1,sin macro,18,0.5601,24.3,0.43,0.567,0.489
+HistGradientBoosting,E1,sin macro,18,0.5872,22.9,0.415,0.581,0.485
+Random Forest,E1+,sin macro,21,0.5384,23.5,0.514,0.702,0.593
+HistGradientBoosting,E1+,sin macro,21,0.5852,23.7,0.525,0.71,0.603
+Random Forest,E2,sin macro,27,0.6529,23.1,0.634,0.882,0.738
+HistGradientBoosting,E2,sin macro,27,0.7429,23.4,0.644,0.884,0.745
+Random Forest,E3,sin macro,33,0.6888,22.4,0.641,0.919,0.755
+HistGradientBoosting,E3,sin macro,33,0.8034,23.2,0.665,0.922,0.773

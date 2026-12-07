@@ -1,0 +1,9 @@
+modelo,escenario,recall con macro,recall sin macro,sin − con,IC 95 % inf.,IC 95 % sup.,sin macro − regla,IC regla inf.,IC regla sup.,incluye 0,"P1 sin macro (límite ≥ −0,05)"
+Random Forest,E1,0.426,0.43,0.004,-0.031,0.039,-0.151,-0.221,-0.081,True,False
+HistGradientBoosting,E1,0.433,0.415,-0.018,-0.067,0.03,-0.165,-0.236,-0.097,True,False
+Random Forest,E1+,0.521,0.514,-0.007,-0.039,0.025,-0.067,-0.143,0.007,True,—
+HistGradientBoosting,E1+,0.532,0.525,-0.007,-0.048,0.036,-0.056,-0.129,0.02,True,—
+Random Forest,E2,0.655,0.634,-0.021,-0.05,0.007,0.053,0.0,0.108,True,—
+HistGradientBoosting,E2,0.676,0.644,-0.032,-0.069,0.004,0.063,0.0,0.123,True,—
+Random Forest,E3,0.665,0.641,-0.025,-0.046,-0.007,0.06,0.0,0.116,False,—
+HistGradientBoosting,E3,0.676,0.665,-0.011,-0.047,0.026,0.085,0.023,0.142,True,—

@@ -1,0 +1,27 @@
+modelo,eje,grupo,n,abandonos,% señalados,recall,FPR,poco estable,dif. recall,IC recall inf.,IC recall sup.,dif. FPR,IC FPR inf.,IC FPR sup.
+Random Forest,Género,Mujer,564,138,18.3,0.377,0.12,False,-0.096,-0.215,0.019,-0.052,-0.116,0.012
+Random Forest,Género,Hombre,321,146,30.8,0.473,0.171,False,0.096,-0.019,0.215,0.052,-0.012,0.116
+Random Forest,Edad,≤20,513,102,3.5,0.078,0.024,False,-0.542,-0.63,-0.456,-0.349,-0.421,-0.278
+Random Forest,Edad,>40,57,32,57.9,0.656,0.48,False,0.259,0.087,0.437,0.36,0.16,0.559
+Random Forest,Edad,31–40,80,48,66.2,0.688,0.625,False,0.315,0.164,0.458,0.518,0.336,0.682
+Random Forest,Edad,26–30,78,46,75.6,0.848,0.625,False,0.503,0.369,0.619,0.518,0.351,0.698
+Random Forest,Edad,21–25,157,56,24.8,0.357,0.188,False,-0.086,-0.224,0.06,0.064,-0.014,0.148
+Random Forest,Nacionalidad,Portuguesa,859,276,22.7,0.42,0.136,False,-0.205,,,0.024,-0.155,0.147
+Random Forest,Nacionalidad,Otra,26,8,26.9,0.625,0.111,True,0.205,,,-0.024,-0.147,0.155
+Random Forest,Beca,Con beca,231,29,8.2,0.241,0.059,True,-0.206,-0.366,-0.023,-0.114,-0.164,-0.063
+Random Forest,Beca,Sin beca,654,255,28.0,0.447,0.173,False,0.206,0.023,0.366,0.114,0.063,0.164
+Random Forest,Necesidades especiales,Sin necesidades,875,282,23.1,0.429,0.137,False,0.429,,,0.137,,
+Random Forest,Necesidades especiales,Con necesidades,10,2,0.0,0.0,0.0,True,-0.429,,,-0.137,,
+HistGradientBoosting,Género,Mujer,564,138,17.0,0.377,0.103,False,-0.109,-0.225,0.007,-0.125,-0.194,-0.058
+HistGradientBoosting,Género,Hombre,321,146,34.6,0.486,0.229,False,0.109,-0.007,0.225,0.125,0.058,0.194
+HistGradientBoosting,Edad,≤20,513,102,8.2,0.196,0.054,False,-0.37,-0.475,-0.26,-0.273,-0.342,-0.2
+HistGradientBoosting,Edad,>40,57,32,57.9,0.688,0.44,False,0.287,0.109,0.452,0.313,0.109,0.513
+HistGradientBoosting,Edad,31–40,80,48,53.8,0.583,0.469,False,0.181,0.016,0.329,0.347,0.177,0.528
+HistGradientBoosting,Edad,26–30,78,46,61.5,0.717,0.469,False,0.339,0.194,0.482,0.347,0.179,0.53
+HistGradientBoosting,Edad,21–25,157,56,26.1,0.357,0.208,False,-0.095,-0.232,0.048,0.082,-0.001,0.171
+HistGradientBoosting,Nacionalidad,Portuguesa,859,276,23.3,0.428,0.141,False,-0.197,,,0.03,-0.147,0.153
+HistGradientBoosting,Nacionalidad,Otra,26,8,26.9,0.625,0.111,True,0.197,,,-0.03,-0.153,0.147
+HistGradientBoosting,Beca,Con beca,231,29,10.0,0.241,0.079,True,-0.214,-0.374,-0.035,-0.091,-0.142,-0.039
+HistGradientBoosting,Beca,Sin beca,654,255,28.1,0.455,0.17,False,0.214,0.035,0.374,0.091,0.039,0.142
+HistGradientBoosting,Necesidades especiales,Sin necesidades,875,282,23.5,0.436,0.14,False,0.436,,,0.015,,
+HistGradientBoosting,Necesidades especiales,Con necesidades,10,2,10.0,0.0,0.125,True,-0.436,,,-0.015,,

@@ -1,0 +1,22 @@
+variable,grupo,media |SHAP|,% de la importancia total
+Age at enrollment,Demográficas,0.0813,20.6
+Application mode,Académicas de matrícula,0.0461,11.7
+Displaced,Demográficas,0.0314,8.0
+GDP,Macroeconómicas,0.0295,7.5
+Previous qualification (grade),Académicas de matrícula,0.0264,6.7
+Mother's occupation,Socioeconómicas,0.0263,6.7
+Course,Académicas de matrícula,0.02,5.1
+Inflation rate,Macroeconómicas,0.0194,4.9
+Unemployment rate,Macroeconómicas,0.018,4.6
+Admission grade,Académicas de matrícula,0.0179,4.5
+Father's qualification,Socioeconómicas,0.017,4.3
+Father's occupation,Socioeconómicas,0.0139,3.5
+Mother's qualification,Socioeconómicas,0.013,3.3
+Gender,Demográficas,0.0128,3.3
+Previous qualification,Académicas de matrícula,0.009,2.3
+Marital status,Demográficas,0.0056,1.4
+Application order,Académicas de matrícula,0.0036,0.9
+Daytime/evening attendance,Académicas de matrícula,0.0022,0.6
+International,Demográficas,0.0003,0.1
+Nacionality,Demográficas,0.0002,0.1
+Educational special needs,Socioeconómicas,0.0,0.0
